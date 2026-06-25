@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+sqlalchemy
+asyncpg
+alembic
+openai
+requests
+beautifulsoup4
+trafilatura
+python-multipart
+httpx
+pytest
+pytest-asyncio
+aiosqlite
