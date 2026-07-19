@@ -1,5 +1,5 @@
 import logging
-from typing import List, Tuple
+from typing import List, Tuple,Dict,Any,Optional
 from app.models.database import SDKRecommendation
 from app.services.llm import call_llm_json
 

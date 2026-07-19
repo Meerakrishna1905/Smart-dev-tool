@@ -212,3 +212,7 @@ If you don't have an API key or if you exceed Gemini's daily free tier quota (li
 4.  **Wrapper Emitter**: When you click "Generate Client Wrapper", the backend uses pre-written local code templates to generate Python, JavaScript, TypeScript, Go, or Java wrapper client code.
 
 This guarantees you can test and demonstrate the full user experience of your application completely for free!
+
+
+https://developer.spotify.com/documentation/web-api/
+Fetch the user's top 10 played tracks

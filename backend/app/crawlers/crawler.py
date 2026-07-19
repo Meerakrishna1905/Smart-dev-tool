@@ -1,9 +1,10 @@
+
 import logging
 import requests
 from bs4 import BeautifulSoup
 import trafilatura
 from urllib.parse import urljoin, urlparse
-from typing import Set, Tuple, List
+from typing import Set, Tuple,List,Optional
 import concurrent.futures
 
 logger = logging.getLogger(__name__)
